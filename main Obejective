@@ -1,0 +1,14 @@
+1. Objective of the project
+The main objective of this project is to analyze customer purchasing behaviour and understand how an e-commerce company can improve customer retention, customer engagement and revenue.
+
+Acquiring new customers is important for an e-commerce business, but retaining existing customers is also essential for long-term growth.
+
+This project aims to answer the following business questions:
+- Who are the most valuable customers?
+- How frequently do customers purchase products?
+- How much money does each customer spend?
+- What percentage of customers make repeat purchases?
+- How many customers have become inactive?
+- How does customer retention change over time?
+- What strategies can improve customer engagement and revenue?
+The project uses RFM analysis, cohort analysis, exploratory data analysis and KPI reporting to answer these questions.
